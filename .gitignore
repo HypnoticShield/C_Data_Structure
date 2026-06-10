@@ -1,0 +1,8 @@
+# Ignore all files without extensions (compiled executables)
+*
+!*/
+!*.*
+
+# Ignore DS_Store and macOS debug symbol folders
+.DS_Store
+*.dSYM/
